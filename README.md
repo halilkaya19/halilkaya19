@@ -5,9 +5,9 @@ half-time musician, full-time developer, some-time normal person
 
 - 📫 How to reach me (Hemen Ulaşım) : kaya1919@hotmail.com
 
-<h3>Youtube Kanalım</h3>
+<h6>Youtube Kanalım ⬇️</h6>
 <p align="left">
-  LİNK :
+  LİNK ➔
   <a href="https://www.youtube.com/@tcodespace19" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/YouTube-Tech%20Code%20Space-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Tech Code Space YouTube" />
   </a>
