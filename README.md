@@ -7,10 +7,10 @@ half-time musician, full-time developer, some-time normal person
 
 <h3>Youtube Kanalım</h3>
 <p align="left">
+  LİNK :
   <a href="https://www.youtube.com/@tcodespace19" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/YouTube-Tech%20Code%20Space-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Tech Code Space YouTube" />
   </a>
-   : <h3>LİNK Youtube Kanalım / Yazılım Dersleri</h3>
 </p>
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=halilkaya19&show_icons=true&locale=en&layout=compact" alt="halilkaya19" /></p>
 <h3 align="left">Languages and Tools:</h3>
